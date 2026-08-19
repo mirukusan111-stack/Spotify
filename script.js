@@ -1,4 +1,4 @@
-    let currfolder = "";
+git     let currfolder = "";
       let songs = [];
 
 async function getsongs(folder) {
